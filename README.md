@@ -5,8 +5,8 @@ An autonomous, holonomic indoor mapping rover built on **ROS 2**, **slam_toolbox
 Senior Project, Electrical Engineering Department, **California Polytechnic State University, San Luis Obispo** (June 2025).
 **Team:** Eugenio Caruso Pasos, Garrett Jones, Timothy Kyle Chu · **Advisor:** Dr. Helen Yu
 
-📄 **[Full Senior Project Report (Google Doc)](https://drive.google.com/open?id=1ryGk3ULGpfn9G1CTFuD7k1oECXRQiiO9cNRZ4DM7kaA)**
-
+📄 **[Full Senior Project Report (Google Doc)](https://drive.google.com/open?id=1ryGk3ULGpfn9G1CTFuD7k1oECXRQiiO9cNRZ4DM7kaA)**  
+🎥 **[Autonomous Mapping Test Runs (YouTube Demo)](https://www.youtube.com/watch?v=kbYRq3oNd5U)**
 <p align="center">
   <img src="docs/images/completed_rovero_build.png" alt="Completed Rovero build" width="480">
   <br>
