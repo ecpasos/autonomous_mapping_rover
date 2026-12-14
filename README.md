@@ -1,4 +1,4 @@
-# Rovero Autonomous 2D LiDAR Mapping Rover
+# Rovero — Autonomous 2D LiDAR Mapping Rover
 
 An autonomous, holonomic indoor mapping rover built on **ROS 2**, **slam_toolbox**, and **Nav2**, with a **dual-ESP32** embedded architecture linked to a host PC over low-latency **ESP-NOW**.
 
@@ -44,6 +44,12 @@ Occupancy grid maps generated autonomously by Rovero with slam_toolbox and Nav2-
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="docs/images/slam_nav2.png" alt="Live SLAM and Nav2 in RViz" width="480">
+  <br>
+  <em>Live slam_toolbox mapping with Nav2 in RViz: colored LiDAR scan points, the rover's pose (red arrow), and the planned path (green).</em>
+</p>
 
 ---
 
